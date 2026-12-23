@@ -10,6 +10,6 @@ Rather than relying on external analog sensors, this logger extracts data direct
 
 - **VESC Protocol Extraction:** Sends native commands (`COMM_GET_VALUES` and `COMM_SAMPLE_PRINT`), validates packets with CRC-16, and unpacks scaled telemetry and 3-phase FOC measurements.
 - **Dual Logging Modes:**
-  - **Telemetry (`telemetry-N.csv`):** Non-blocking 20 Hz logging of RPM, duty cycle, currents, input voltage, MOSFET/motor temperatures, $I_d$/$I_q$, and $V_d$/$V_q$.
+  - **Telemetry (`telemetry-N.csv`):** Non-blocking 20 Hz logging of RPM, duty cycle, currents, input voltage, MOSFET/motor temperatures, $I_d$ / $I_q$, and $V_d$ / $V_q$.
   - **FOC Burst Sampling (`log-N.csv`):** Duty-cycle hysteresis trigger (arm `> 0.50`, disarm `< 0.48`) capturing up to 5 bursts of 2,000 samples (3-phase currents/voltages, total current, $V_{\text{zero}}$, and phase angle).
 - **Wi-Fi Web Dashboard:** Starts an access point (`VESC_Logger_AP`) allowing start/stop logging sessions, download CSV logs, and delete old files via browser.
